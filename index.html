@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Öğretmenler Günü</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background-color: #000; /* Sade siyah arka plan */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+  }
+
+  /* Kimya tüpü sembolü animasyonu */
+  .chem-icon {
+    font-size: 100px;
+    margin-top: 50px;
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+
+  /* Ana mesaj animasyonu */
+  .message {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 50px;
+    opacity: 0;
+    animation: fadeIn 2s forwards 0.5s;
+  }
+
+  @keyframes fadeIn {
+    to { opacity: 1; }
+  }
+
+  /* Alt yazar animasyonu */
+  .author {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    opacity: 0;
+    animation: fadeIn 2s forwards 1.5s;
+  }
+
+  /* Basit parlama efekti */
+  .author::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #0ff;
+    animation: shine 2s linear infinite;
+  }
+
+  @keyframes shine {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+</style>
+</head>
+<body>
+
+<!-- Kimya tüpü sembolü (emoji veya SVG ile değiştirebilirsin) -->
+<div class="chem-icon">👨‍🔬</div>
+
+<!-- Ana mesaj -->
+<div class="message">Öğretmenler Gününüz Kutlu Olsun, Abdullah Hocam!</div>
+
+<!-- Alt yazar -->
+<div class="author">by Yusuf TÜRKEFE</div>
+
+</body>
+</html>
